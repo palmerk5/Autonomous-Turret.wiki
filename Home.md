@@ -14,7 +14,7 @@ What you will need:
 
 To Start:
 
-Build the circuits found in the resources section for the Arduino and the Raspberry Pi. The Arduino circuit diagram is named (insert name). The Raspberry Pi circuit diagram is named (insert name). The Raspberry Pi controls the Servos that control the motion of the gun as well as the webcam. Notice how the Arduino and Raspberry Pi are connected. The Raspberry Pi is also responsible for sending a signal to the Arduino. The Arduino uses that signal from the Raspberry Pi to control the operation of the gun.
+Build the circuits found in the resources section for the Arduino and the Raspberry Pi. The Arduino circuit diagram is named https://github.com/palmerk5/Autonomous-Turret/blob/master/3EAC0DCA-AA27-4DDF-A3CC-D979320038B5.png. The Raspberry Pi circuit diagram is named (insert name). The Raspberry Pi controls the Servos that control the motion of the gun as well as the webcam. Notice how the Arduino and Raspberry Pi are connected. The Raspberry Pi is also responsible for sending a signal to the Arduino. The Arduino uses that signal from the Raspberry Pi to control the operation of the gun.
 
 The Software:
 
