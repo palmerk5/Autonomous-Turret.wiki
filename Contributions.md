@@ -4,6 +4,8 @@ Wiki page
 
 Arduino
 
+
+
 Alex:
 
 Raspberry Pi
@@ -11,11 +13,13 @@ Raspberry Pi
 Face tracking code
 
 
+
 Casey:
 
 Turret setup
 
 Transistor setup
+
 
 
 Brandt:
