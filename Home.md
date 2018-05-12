@@ -18,7 +18,7 @@ Build the circuits found in the resources section for the Arduino and the Raspbe
 
 The Software:
 
-Upload the code for the face tracking software to the Raspberry Pi found in the resources section titled (insert name). This is what controls the Servos and sends a signal to the Arduino when a face is spotted. Now download the file for the Arduino named GroupProject.ino. Upload the code to the Arduino, this is responsible for taking in the signal from the Raspberry Pi, interpreting it, and sending the power to the gun when necessary. 
+Upload the code for the face tracking software to the Raspberry Pi found in the resources section titled runFanBot.py & runFanBoy.py. This is what controls the Servos and sends a signal to the Arduino when a face is spotted. Now download the file for the Arduino named GroupProject.ino. Upload the code to the Arduino, this is responsible for taking in the signal from the Raspberry Pi, interpreting it, and sending the power to the gun when necessary. 
 
 
 That's it! You should now have a working final project. 
